@@ -74,7 +74,7 @@ status: Open to opportunities 🟢
 
 | 🎭 Automated E2E & Functional Tests | 📝 Test Cases Designed & Maintained | 🐞 Defects Tracked in JIRA | ⚙️ CI Trigger |
 |:---:|:---:|:---:|:---:|
-| **200+** | **300+** | **500+** | **Every Commit** |
+| **370+** | **300+** | **700+** | **Every Commit** |
 
 </div>
 
